@@ -4,6 +4,7 @@
 .gitattributes
 
 # Assistant instructions
+AGENTS.md
 CLAUDE.md
 
 # VS Code and IDE files
